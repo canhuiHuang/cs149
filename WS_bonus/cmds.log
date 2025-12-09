@@ -1,0 +1,11 @@
+    1  history -w
+    2  git init
+    3  git remote add https://github.com/canhuiHuang/cs149.git
+    4  git remote add origin https://github.com/canhuiHuang/cs149.git
+    5  mkdir WS_bonus
+    6  cd WS_bnus
+    7  cd WS_bonus
+    8  git add .
+    9  wget -O out.pdf https://tinyurl.com/yy94jltt
+   10  ls -latr
+   11  history > cmds.log

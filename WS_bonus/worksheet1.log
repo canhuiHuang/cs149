@@ -1,0 +1,58 @@
+    1  history -w
+    2  git init
+    3  git remote add https://github.com/canhuiHuang/cs149.git
+    4  git remote add origin https://github.com/canhuiHuang/cs149.git
+    5  mkdir WS_bonus
+    6  cd WS_bnus
+    7  cd WS_bonus
+    8  git add .
+    9  wget -O out.pdf https://tinyurl.com/yy94jltt
+   10  ls -latr
+   11  history > cmds.log
+   12  git add cmds.log *.c
+   13  cd ..
+   14  git add cmds.log *.c
+   15  cd WS1
+   16  git add *.c
+   17  cd ..
+   18  cd WS_bonus
+   19  git add cmds.log
+   20  git commit -m "First commit" -a
+   21  git config --global user.email canhui.huang@sjsu.edu
+   22  git config --global user.name Canhui
+   23  git commit -m "First commit" -a
+   24  git branch
+   25  git push -u origin main
+   26  git push -u origin master
+   27  cd ~
+   28  git clone git://g.csail.mit.edu/xv6-labs-2023
+   29  cd xv6-labs-2023
+   30  make qemu
+   31  $make qemu
+   32  sudo apt update
+   33  sudo apt install gcc-riscv64-unknown-elf binutils-riscv64-unknown-elf
+   34  make qemu
+   35  make clean
+   36  make qemu
+   37  which qemu-system-riscv64
+   38  sudo apt install qemu-system-misc
+   39  make clean
+   40  make qemu
+   41  ls
+   42  cd user
+   43  ls
+   44  touch sleep.c
+   45  explorer.exe .
+   46  nano Makefile
+   47  cd ..
+   48  ls
+   49  nano Makefile
+   50  make clean
+   51  make qemu
+   52  nano Makefile
+   53  ls
+   54  make clean
+   55  rm -f fs.img
+   56  make qemu
+   57  ./grade-lab-util sleep
+   58  history > worksheet1.log
